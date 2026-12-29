@@ -278,5 +278,17 @@
   });
 })();
 </script>
+<!-- Happy New Year 2027 entry overlay: delete this whole block to remove it -->
+<div id="holiday-overlay-2027" style="position:fixed;inset:0;z-index:99999;background:rgba(10,15,30,0.92);display:flex;align-items:center;justify-content:center;padding:20px;box-sizing:border-box">
+  <div style="position:relative;max-width:min(92vw,760px);max-height:92vh;text-align:center">
+    <button id="holiday-overlay-close" aria-label="Close" style="position:absolute;top:-14px;right:-14px;width:40px;height:40px;border-radius:50%;border:none;background:#ffffff;color:#111111;font-size:24px;line-height:1;cursor:pointer;z-index:2">&times;</button>
+    <img src="holiday-card-2027.jpg" alt="Happy New Year 2027" style="display:block;width:100%;height:auto;max-height:80vh;object-fit:contain;border-radius:12px">
+    <button id="holiday-overlay-enter" style="margin-top:16px;padding:12px 28px;border:none;border-radius:999px;background:#c9a227;color:#111111;font-size:17px;font-weight:700;cursor:pointer">Enter Website</button>
+  </div>
+</div>
+<script>
+(function(){var o=document.getElementById('holiday-overlay-2027');if(!o)return;try{if(sessionStorage.getItem('holiday-overlay-2027-seen')){o.remove();return;}sessionStorage.setItem('holiday-overlay-2027-seen','1');}catch(e){}function closeOverlay(){if(o.parentNode)o.remove();}document.getElementById('holiday-overlay-close').addEventListener('click',closeOverlay);document.getElementById('holiday-overlay-enter').addEventListener('click',closeOverlay);setTimeout(closeOverlay,9000);})();
+</script>
+<!-- /Happy New Year 2027 entry overlay -->
 </body>
 </html>
